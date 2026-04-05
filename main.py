@@ -2,6 +2,11 @@
 # Purpose: FastAPI WebSocket Orchestrator with Enterprise Stability & Binary Support
 # Handles: Binary Audio Chunks & JSON Command Messages
 
+import utils.net
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import os
 import base64
 import uuid
