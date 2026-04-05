@@ -9,7 +9,6 @@ __pycache__/
 *$py.class
 venv/
 env/
-.env
 
 # Models & Data
 *.wav
@@ -22,5 +21,6 @@ models/
 # System
 .DS_Store
 Thumbs.db
-.vscode/
 .idea/
+config.bat
+node_modules
